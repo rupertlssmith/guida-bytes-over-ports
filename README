@@ -1,0 +1,6 @@
+# Bytes over Ports for Guida Elm compiler
+
+Build it with:
+
+    node ~/guida/bin/index.js make src/Main.elm --output=main.js
+
